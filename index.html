@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Application Form</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Online Application Form</h1>
+    <form id="applicationForm" method="post" action="submit.php">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" pattern="[0-9]{7,15}" required>
+
+      <label for="course">Course Applying For</label>
+      <select id="course" name="course" required>
+        <option value="">-- Select a Course --</option>
+        <option value="Computer Science">Computer Science</option>
+        <option value="Artificial Intelligence">Artificial Intelligence</option>
+        <option value="Cybersecurity">Cybersecurity</option>
+        <option value="Data Science">Data Science</option>
+      </select>
+
+      <label for="bio">Short Bio</label>
+      <textarea id="bio" name="bio" rows="4" placeholder="Tell us about yourself..."></textarea>
+
+      <button type="submit">Submit Application</button>
+    </form>
+  </div>
+</body>
+</html>
